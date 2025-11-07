@@ -1,0 +1,2 @@
+# COMPARATIVE-ANALYSIS-OF-CHICKEN-AND-MUTTON-SPOILAGE-BY-ANALYZING-METHANE-AND-AMONIAUSING-IOT
+Built an IoT-enabled system to detect spoilage by monitoring  methane and ammonia levels in chicken and mutton. Employed gas sensors (e.g., MQ-4 and MQ-135 sensors) to  collect data on meat freshness and environmental conditions.Trained a machine learning model to classify spoilage levels,  helping ensure food safety and reduce health risks.
