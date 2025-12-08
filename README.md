@@ -10,7 +10,7 @@
         Improve food safety awareness using automation.
 
 ### 🛠️ Technologies & Components Used:
-        - **Hardware:**
+           Hardware:
                 Arduino / ESP Board
                 MQ-4 Gas Sensor (Methane Detection)
                 MQ-135 Gas Sensor (Ammonia and Air Quality)
@@ -18,7 +18,7 @@
                 Connecting Wires & Breadboard
                 Power Supply
         
-        - **Software:**
+            Software:
                 Arduino IDE
                 Python
                 Machine Learning (CNN / Classification Model)
